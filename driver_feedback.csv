@@ -1,0 +1,901 @@
+date,zone,rainy,message
+2025-06-12,Nakawa,0,"Charging queue at Nakawa too long, I lost two hours"
+2025-01-23,Rubaga,0,When does the weekly payout arrive?
+2025-01-01,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-01-11,Kololo_Bugolobi,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-25,Nakawa,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-03-12,Industrial_Area,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-14,CBD_Downtown,1,How do I update my payment number?
+2025-02-14,CBD_Downtown,1,How do I update my payment number?
+2025-03-09,CBD_Downtown,1,Why are there no chargers downtown? I lose money when it rains
+2025-04-01,Kawempe,1,"Charging queue at Kawempe too long, I lost two hours"
+2025-03-11,Makindye,0,"App is showing a wrong fare, please check"
+2025-06-10,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-01-02,Industrial_Area,0,When does the weekly payout arrive?
+2025-05-30,Industrial_Area,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-02-17,Rubaga,0,How do I update my payment number?
+2025-06-20,Kawempe,0,Bonus helped me stay out today
+2025-06-26,Rubaga,0,When does the weekly payout arrive?
+2025-06-15,Rubaga,0,Bonus helped me stay out today
+2025-05-31,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-01-01,Industrial_Area,0,Bonus helped me stay out today
+2025-06-22,Kawempe,0,How do I update my payment number?
+2025-04-24,Rubaga,0,When does the weekly payout arrive?
+2025-03-10,Rubaga,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-05-12,Makindye,0,"Charger at Makindye was free, thank you"
+2025-01-12,Ntinda,0,"App is showing a wrong fare, please check"
+2025-01-29,Makindye,0,"App is showing a wrong fare, please check"
+2025-03-28,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-03-15,CBD_Downtown,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-05-04,Rubaga,0,"App is showing a wrong fare, please check"
+2025-03-16,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-01-04,Kawempe,0,How do I update my payment number?
+2025-02-25,Kololo_Bugolobi,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-25,Kawempe,0,How do I update my payment number?
+2025-03-10,Kawempe,1,How do I update my payment number?
+2025-06-21,CBD_Downtown,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-04-04,Rubaga,1,When does the weekly payout arrive?
+2025-02-11,Rubaga,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-01-27,Industrial_Area,0,How do I update my payment number?
+2025-03-26,Nakawa,0,When does the weekly payout arrive?
+2025-03-07,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-01-02,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-02-22,Nakawa,0,How do I update my payment number?
+2025-06-12,Nakawa,0,How do I update my payment number?
+2025-03-19,Industrial_Area,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-27,Nakawa,0,When does the weekly payout arrive?
+2025-02-16,Makindye,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-09,Makindye,0,When does the weekly payout arrive?
+2025-01-29,CBD_Downtown,0,"Wipers and heater finished my charge, range anxiety is real"
+2025-04-12,Nakawa,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-02-22,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-01-20,Industrial_Area,0,"Charger at Industrial was free, thank you"
+2025-02-20,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-01-02,Makindye,0,When does the weekly payout arrive?
+2025-06-25,Rubaga,0,"App is showing a wrong fare, please check"
+2025-04-01,Industrial_Area,1,Bonus helped me stay out today
+2025-06-04,Kawempe,1,Why are there no chargers downtown? I lose money when it rains
+2025-01-11,Kawempe,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-05-15,Kawempe,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-03-17,Ntinda,0,How do I update my payment number?
+2025-05-17,Ntinda,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-02-09,Kawempe,0,When does the weekly payout arrive?
+2025-04-03,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-06-28,Nakawa,0,How do I update my payment number?
+2025-04-15,CBD_Downtown,1,When does the weekly payout arrive?
+2025-04-05,Ntinda,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-14,CBD_Downtown,1,Why are there no chargers downtown? I lose money when it rains
+2025-05-08,Makindye,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-04-21,Kawempe,1,How do I update my payment number?
+2025-03-15,Makindye,0,When does the weekly payout arrive?
+2025-01-28,Makindye,0,When does the weekly payout arrive?
+2025-01-17,Rubaga,0,When does the weekly payout arrive?
+2025-04-21,CBD_Downtown,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-03-18,Rubaga,0,When does the weekly payout arrive?
+2025-05-21,Industrial_Area,0,How do I update my payment number?
+2025-01-06,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-01-11,Rubaga,1,"Charging queue at Rubaga too long, I lost two hours"
+2025-02-10,Rubaga,0,When does the weekly payout arrive?
+2025-01-14,Kololo_Bugolobi,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-03-08,Nakawa,0,Bonus helped me stay out today
+2025-04-01,Kololo_Bugolobi,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-04-24,CBD_Downtown,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-04-21,Nakawa,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-08,Makindye,0,"Charger at Makindye was free, thank you"
+2025-05-14,CBD_Downtown,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-04-01,CBD_Downtown,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-03-03,Nakawa,1,"App is showing a wrong fare, please check"
+2025-05-17,Nakawa,0,When does the weekly payout arrive?
+2025-03-27,Industrial_Area,0,How do I update my payment number?
+2025-01-19,Rubaga,0,How do I update my payment number?
+2025-02-19,Kawempe,0,"App is showing a wrong fare, please check"
+2025-04-14,Kawempe,0,When does the weekly payout arrive?
+2025-05-16,Industrial_Area,0,Why are there no chargers downtown? I lose money when it rains
+2025-02-25,Ntinda,1,"Charger at Ntinda was free, thank you"
+2025-04-28,Rubaga,0,When does the weekly payout arrive?
+2025-02-22,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-03-03,Makindye,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-04-24,Rubaga,0,Bonus helped me stay out today
+2025-03-14,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-05-18,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-05-25,Rubaga,1,"Charging queue at Rubaga too long, I lost two hours"
+2025-06-19,Kawempe,0,"Charger at Kawempe was free, thank you"
+2025-05-13,Rubaga,1,Bonus helped me stay out today
+2025-03-27,Rubaga,0,How do I update my payment number?
+2025-02-28,CBD_Downtown,0,How do I update my payment number?
+2025-02-03,Ntinda,0,When does the weekly payout arrive?
+2025-03-08,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-05-06,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-04-08,Rubaga,1,"App is showing a wrong fare, please check"
+2025-05-29,Rubaga,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-05-04,CBD_Downtown,0,How do I update my payment number?
+2025-05-28,Industrial_Area,0,When does the weekly payout arrive?
+2025-02-25,Kawempe,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-06-18,Ntinda,0,When does the weekly payout arrive?
+2025-01-02,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-05-09,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-06-16,Kawempe,0,When does the weekly payout arrive?
+2025-01-08,CBD_Downtown,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-06-06,Makindye,0,How do I update my payment number?
+2025-04-02,Makindye,1,"App is showing a wrong fare, please check"
+2025-05-03,Rubaga,0,When does the weekly payout arrive?
+2025-03-21,Nakawa,0,"Wipers and heater finished my charge, range anxiety is real"
+2025-03-25,Kawempe,0,Bonus helped me stay out today
+2025-04-27,Industrial_Area,1,Why are there no chargers downtown? I lose money when it rains
+2025-06-02,CBD_Downtown,0,Bonus helped me stay out today
+2025-05-19,Industrial_Area,0,When does the weekly payout arrive?
+2025-02-22,Ntinda,0,How do I update my payment number?
+2025-05-31,Kololo_Bugolobi,0,How do I update my payment number?
+2025-05-30,Makindye,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-16,Ntinda,0,"App is showing a wrong fare, please check"
+2025-05-03,Ntinda,0,"App is showing a wrong fare, please check"
+2025-04-07,Makindye,1,"Charger at Makindye was free, thank you"
+2025-03-19,Rubaga,1,How do I update my payment number?
+2025-01-09,Nakawa,0,When does the weekly payout arrive?
+2025-03-06,Nakawa,0,"App is showing a wrong fare, please check"
+2025-04-28,Industrial_Area,0,Bonus helped me stay out today
+2025-05-25,Nakawa,1,When does the weekly payout arrive?
+2025-01-19,CBD_Downtown,0,"Wipers and heater finished my charge, range anxiety is real"
+2025-01-25,Industrial_Area,0,"Charger at Industrial was free, thank you"
+2025-05-01,CBD_Downtown,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-05-13,Makindye,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-01-17,Makindye,0,"App is showing a wrong fare, please check"
+2025-01-15,Nakawa,1,"App is showing a wrong fare, please check"
+2025-03-27,Makindye,0,"Charger at Makindye was free, thank you"
+2025-04-16,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-04-10,Rubaga,0,How do I update my payment number?
+2025-03-09,Industrial_Area,1,Why are there no chargers downtown? I lose money when it rains
+2025-05-03,Ntinda,0,"App is showing a wrong fare, please check"
+2025-04-17,Rubaga,0,"App is showing a wrong fare, please check"
+2025-05-19,Kawempe,0,When does the weekly payout arrive?
+2025-03-17,Industrial_Area,0,Why are there no chargers downtown? I lose money when it rains
+2025-03-09,Industrial_Area,1,How do I update my payment number?
+2025-01-26,Industrial_Area,0,How do I update my payment number?
+2025-03-26,Ntinda,0,"App is showing a wrong fare, please check"
+2025-04-22,Nakawa,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-01-20,Nakawa,0,"App is showing a wrong fare, please check"
+2025-05-09,Kawempe,0,Bonus helped me stay out today
+2025-06-24,Kololo_Bugolobi,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-06-26,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-01-27,Industrial_Area,0,How do I update my payment number?
+2025-02-09,Rubaga,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-04-30,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-05-20,Rubaga,0,When does the weekly payout arrive?
+2025-03-11,Industrial_Area,0,When does the weekly payout arrive?
+2025-02-27,Industrial_Area,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-19,Makindye,0,Bonus helped me stay out today
+2025-02-13,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-02-19,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-04-25,Rubaga,0,When does the weekly payout arrive?
+2025-03-18,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-03-28,CBD_Downtown,0,Why are there no chargers downtown? I lose money when it rains
+2025-01-06,Makindye,0,When does the weekly payout arrive?
+2025-03-24,Kawempe,0,"Charger at Kawempe was free, thank you"
+2025-01-29,Makindye,0,How do I update my payment number?
+2025-02-09,Makindye,0,When does the weekly payout arrive?
+2025-04-13,Ntinda,1,Bonus helped me stay out today
+2025-06-24,Rubaga,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-05-12,CBD_Downtown,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-04-25,Makindye,0,"Charger at Makindye was free, thank you"
+2025-06-28,Kololo_Bugolobi,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-01-08,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-06-02,Kololo_Bugolobi,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-01,Ntinda,1,Bonus helped me stay out today
+2025-06-06,Nakawa,0,"App is showing a wrong fare, please check"
+2025-04-08,CBD_Downtown,1,When does the weekly payout arrive?
+2025-04-28,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-01-19,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-03-19,Ntinda,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-02-26,Kawempe,0,"App is showing a wrong fare, please check"
+2025-04-06,Rubaga,0,"App is showing a wrong fare, please check"
+2025-04-21,Kawempe,1,How do I update my payment number?
+2025-04-06,Industrial_Area,0,Bonus helped me stay out today
+2025-02-21,Kawempe,0,"App is showing a wrong fare, please check"
+2025-05-17,Kololo_Bugolobi,0,How do I update my payment number?
+2025-03-27,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-06-06,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-02-03,Ntinda,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-06-11,Rubaga,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-04-08,Kololo_Bugolobi,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-01-14,Nakawa,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-01-28,Kawempe,0,How do I update my payment number?
+2025-05-29,Ntinda,0,"App is showing a wrong fare, please check"
+2025-05-20,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-02-16,Nakawa,0,How do I update my payment number?
+2025-04-30,Nakawa,0,"App is showing a wrong fare, please check"
+2025-06-09,Kawempe,0,How do I update my payment number?
+2025-02-14,Kawempe,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-04-16,CBD_Downtown,0,Bonus helped me stay out today
+2025-05-05,Kawempe,0,How do I update my payment number?
+2025-05-25,Kawempe,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-24,Nakawa,0,When does the weekly payout arrive?
+2025-04-16,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-03-12,Kawempe,1,"App is showing a wrong fare, please check"
+2025-03-14,Ntinda,0,How do I update my payment number?
+2025-01-20,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-01-25,Industrial_Area,0,How do I update my payment number?
+2025-04-01,CBD_Downtown,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-02-02,Makindye,1,When does the weekly payout arrive?
+2025-01-05,Kawempe,0,When does the weekly payout arrive?
+2025-05-13,CBD_Downtown,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-01-11,Rubaga,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-01-12,Industrial_Area,0,How do I update my payment number?
+2025-04-02,Rubaga,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-03-11,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-01-26,Industrial_Area,0,Why are there no chargers downtown? I lose money when it rains
+2025-03-19,Kololo_Bugolobi,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-03-13,CBD_Downtown,0,When does the weekly payout arrive?
+2025-02-14,Kololo_Bugolobi,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-04-30,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-01-30,Kawempe,0,When does the weekly payout arrive?
+2025-03-05,Ntinda,0,When does the weekly payout arrive?
+2025-01-31,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-01-19,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-03-09,Kololo_Bugolobi,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-05-22,Industrial_Area,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-04-25,Makindye,0,When does the weekly payout arrive?
+2025-03-17,Makindye,0,"Charger at Makindye was free, thank you"
+2025-04-01,CBD_Downtown,1,"Charger at CBD was free, thank you"
+2025-06-23,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-06-06,Nakawa,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-02-14,Kololo_Bugolobi,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-04-21,Rubaga,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-03-08,CBD_Downtown,0,How do I update my payment number?
+2025-01-31,CBD_Downtown,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-06-09,Makindye,0,"Charging queue at Makindye too long, I lost two hours"
+2025-05-10,Rubaga,0,When does the weekly payout arrive?
+2025-02-18,Nakawa,0,"App is showing a wrong fare, please check"
+2025-02-03,Kawempe,0,When does the weekly payout arrive?
+2025-05-17,Ntinda,0,When does the weekly payout arrive?
+2025-03-19,Kololo_Bugolobi,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-04-05,Nakawa,1,Bonus helped me stay out today
+2025-04-02,Ntinda,1,Why are there no chargers downtown? I lose money when it rains
+2025-01-05,Kawempe,0,When does the weekly payout arrive?
+2025-05-03,CBD_Downtown,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-03-08,Kawempe,0,"App is showing a wrong fare, please check"
+2025-06-23,Rubaga,0,Bonus helped me stay out today
+2025-02-15,Makindye,0,"Charger at Makindye was free, thank you"
+2025-04-26,Makindye,0,"Charging queue at Makindye too long, I lost two hours"
+2025-04-13,Kawempe,1,When does the weekly payout arrive?
+2025-05-19,Nakawa,0,When does the weekly payout arrive?
+2025-05-06,Kawempe,0,When does the weekly payout arrive?
+2025-01-22,Makindye,0,"App is showing a wrong fare, please check"
+2025-04-19,Kololo_Bugolobi,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-29,Nakawa,0,"App is showing a wrong fare, please check"
+2025-03-05,Makindye,0,How do I update my payment number?
+2025-01-24,Industrial_Area,0,When does the weekly payout arrive?
+2025-06-09,Industrial_Area,0,Bonus helped me stay out today
+2025-02-07,Industrial_Area,0,Bonus helped me stay out today
+2025-02-19,CBD_Downtown,0,When does the weekly payout arrive?
+2025-06-16,CBD_Downtown,0,Bonus helped me stay out today
+2025-03-19,Makindye,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-05,Nakawa,0,When does the weekly payout arrive?
+2025-01-27,Makindye,0,When does the weekly payout arrive?
+2025-06-27,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-05-28,Kawempe,0,Bonus helped me stay out today
+2025-02-15,Ntinda,0,How do I update my payment number?
+2025-06-26,Industrial_Area,0,How do I update my payment number?
+2025-05-30,Ntinda,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-23,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-06-08,Kawempe,0,How do I update my payment number?
+2025-06-23,Makindye,0,When does the weekly payout arrive?
+2025-06-07,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-01-09,Industrial_Area,0,How do I update my payment number?
+2025-04-30,Industrial_Area,0,When does the weekly payout arrive?
+2025-06-21,Nakawa,0,How do I update my payment number?
+2025-06-21,Ntinda,0,When does the weekly payout arrive?
+2025-06-02,Rubaga,0,When does the weekly payout arrive?
+2025-06-16,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-03-13,Kololo_Bugolobi,0,How do I update my payment number?
+2025-03-28,CBD_Downtown,0,Why are there no chargers downtown? I lose money when it rains
+2025-06-29,Nakawa,0,Bonus helped me stay out today
+2025-01-05,Rubaga,0,How do I update my payment number?
+2025-04-21,Makindye,1,How do I update my payment number?
+2025-06-15,Nakawa,0,How do I update my payment number?
+2025-01-07,Rubaga,0,How do I update my payment number?
+2025-02-05,Rubaga,0,"App is showing a wrong fare, please check"
+2025-05-10,CBD_Downtown,0,When does the weekly payout arrive?
+2025-02-16,Nakawa,0,"App is showing a wrong fare, please check"
+2025-01-28,Kawempe,0,Bonus helped me stay out today
+2025-01-30,Ntinda,0,"App is showing a wrong fare, please check"
+2025-06-14,Makindye,0,When does the weekly payout arrive?
+2025-06-02,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-05-15,CBD_Downtown,1,When does the weekly payout arrive?
+2025-03-16,Kawempe,0,Bonus helped me stay out today
+2025-01-01,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-03-11,Rubaga,0,Bonus helped me stay out today
+2025-06-13,Ntinda,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-05-16,Rubaga,0,How do I update my payment number?
+2025-05-13,Ntinda,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-02-25,Nakawa,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-29,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-03-15,Makindye,0,Why are there no chargers downtown? I lose money when it rains
+2025-01-14,Nakawa,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-01-02,Nakawa,0,How do I update my payment number?
+2025-06-29,Makindye,0,"App is showing a wrong fare, please check"
+2025-03-31,Rubaga,1,Bonus helped me stay out today
+2025-06-02,Nakawa,0,When does the weekly payout arrive?
+2025-05-23,Kololo_Bugolobi,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-04-18,Rubaga,0,Bonus helped me stay out today
+2025-02-14,Rubaga,1,How do I update my payment number?
+2025-05-06,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-05-05,Kawempe,0,"Wipers and heater finished my charge, range anxiety is real"
+2025-02-01,Nakawa,0,"App is showing a wrong fare, please check"
+2025-06-25,Kawempe,0,When does the weekly payout arrive?
+2025-02-17,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-02-22,Rubaga,0,Bonus helped me stay out today
+2025-03-16,Industrial_Area,0,When does the weekly payout arrive?
+2025-03-15,Makindye,0,"Charging queue at Makindye too long, I lost two hours"
+2025-06-15,Ntinda,0,"App is showing a wrong fare, please check"
+2025-01-22,CBD_Downtown,0,When does the weekly payout arrive?
+2025-06-24,Makindye,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-01-03,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-04-02,Rubaga,1,Why are there no chargers downtown? I lose money when it rains
+2025-05-13,Ntinda,1,"App is showing a wrong fare, please check"
+2025-02-11,Kawempe,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-06-13,CBD_Downtown,0,Bonus helped me stay out today
+2025-05-08,Ntinda,0,Bonus helped me stay out today
+2025-06-06,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-06-22,Industrial_Area,0,When does the weekly payout arrive?
+2025-02-14,Nakawa,1,Bonus helped me stay out today
+2025-02-20,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-05-11,Nakawa,0,When does the weekly payout arrive?
+2025-01-30,Kawempe,0,How do I update my payment number?
+2025-01-07,Makindye,0,How do I update my payment number?
+2025-02-04,Industrial_Area,0,Bonus helped me stay out today
+2025-06-04,Nakawa,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-04-14,Kawempe,0,How do I update my payment number?
+2025-05-21,Kawempe,0,"Charger at Kawempe was free, thank you"
+2025-02-06,Rubaga,0,How do I update my payment number?
+2025-06-07,Nakawa,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-18,Ntinda,0,How do I update my payment number?
+2025-06-22,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-03-28,Kawempe,0,"Charger at Kawempe was free, thank you"
+2025-04-04,Makindye,1,When does the weekly payout arrive?
+2025-02-06,Makindye,0,How do I update my payment number?
+2025-02-15,Kawempe,0,When does the weekly payout arrive?
+2025-04-09,CBD_Downtown,0,When does the weekly payout arrive?
+2025-02-23,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-05-17,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-04-28,Industrial_Area,0,Bonus helped me stay out today
+2025-05-07,Rubaga,0,When does the weekly payout arrive?
+2025-05-06,CBD_Downtown,0,How do I update my payment number?
+2025-05-10,Makindye,0,When does the weekly payout arrive?
+2025-01-17,Makindye,0,When does the weekly payout arrive?
+2025-02-27,Nakawa,0,"App is showing a wrong fare, please check"
+2025-03-26,Rubaga,0,"App is showing a wrong fare, please check"
+2025-01-07,Ntinda,0,When does the weekly payout arrive?
+2025-01-22,Nakawa,0,How do I update my payment number?
+2025-06-08,Kololo_Bugolobi,0,How do I update my payment number?
+2025-03-12,Rubaga,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-22,Kololo_Bugolobi,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-05-20,Industrial_Area,0,When does the weekly payout arrive?
+2025-01-25,Rubaga,0,When does the weekly payout arrive?
+2025-04-16,Kololo_Bugolobi,0,How do I update my payment number?
+2025-04-07,CBD_Downtown,1,Bonus helped me stay out today
+2025-01-25,Rubaga,0,How do I update my payment number?
+2025-03-18,Kawempe,0,Bonus helped me stay out today
+2025-01-29,Makindye,0,"App is showing a wrong fare, please check"
+2025-01-29,Nakawa,0,How do I update my payment number?
+2025-02-05,Makindye,0,When does the weekly payout arrive?
+2025-04-15,Ntinda,1,"Charging queue at Ntinda too long, I lost two hours"
+2025-02-12,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-01-12,Rubaga,0,"App is showing a wrong fare, please check"
+2025-06-07,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-04-06,Kawempe,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-04-12,Ntinda,1,"Charging queue at Ntinda too long, I lost two hours"
+2025-01-10,Nakawa,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-05-17,Kawempe,0,How do I update my payment number?
+2025-06-19,Kololo_Bugolobi,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-06-23,Ntinda,0,Why are there no chargers downtown? I lose money when it rains
+2025-01-18,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-01-26,Nakawa,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-06-26,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-03-26,Ntinda,0,"Charging queue at Ntinda too long, I lost two hours"
+2025-04-29,CBD_Downtown,1,Why are there no chargers downtown? I lose money when it rains
+2025-02-10,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-01-17,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-02-04,Makindye,0,"Charger at Makindye was free, thank you"
+2025-05-16,Kololo_Bugolobi,0,How do I update my payment number?
+2025-03-13,CBD_Downtown,0,Bonus helped me stay out today
+2025-04-07,Kololo_Bugolobi,1,"App is showing a wrong fare, please check"
+2025-01-05,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-06-10,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-01-16,Rubaga,0,"App is showing a wrong fare, please check"
+2025-04-04,Kawempe,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-03-08,Kawempe,0,Why are there no chargers downtown? I lose money when it rains
+2025-05-16,Rubaga,0,Bonus helped me stay out today
+2025-02-13,Kawempe,0,Bonus helped me stay out today
+2025-03-15,Kawempe,0,"App is showing a wrong fare, please check"
+2025-05-31,Ntinda,0,Bonus helped me stay out today
+2025-02-21,Ntinda,0,When does the weekly payout arrive?
+2025-06-21,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-04-11,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-05-20,Kololo_Bugolobi,0,How do I update my payment number?
+2025-01-04,Makindye,0,"App is showing a wrong fare, please check"
+2025-01-14,Industrial_Area,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-30,Kawempe,0,"App is showing a wrong fare, please check"
+2025-06-04,Kawempe,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-14,Nakawa,0,How do I update my payment number?
+2025-02-26,Rubaga,0,"App is showing a wrong fare, please check"
+2025-06-29,Ntinda,0,Bonus helped me stay out today
+2025-03-16,Kawempe,0,"App is showing a wrong fare, please check"
+2025-05-13,Makindye,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-01-30,Kawempe,0,"Wipers and heater finished my charge, range anxiety is real"
+2025-02-13,Nakawa,0,"App is showing a wrong fare, please check"
+2025-03-15,Nakawa,0,"App is showing a wrong fare, please check"
+2025-05-04,Makindye,0,"App is showing a wrong fare, please check"
+2025-01-07,Rubaga,0,When does the weekly payout arrive?
+2025-05-27,Nakawa,0,How do I update my payment number?
+2025-03-04,Ntinda,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-14,CBD_Downtown,1,"Charging queue at CBD too long, I lost two hours"
+2025-05-24,Kawempe,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-03-17,Makindye,0,"App is showing a wrong fare, please check"
+2025-02-04,Kololo_Bugolobi,0,How do I update my payment number?
+2025-02-08,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-02-19,Industrial_Area,0,When does the weekly payout arrive?
+2025-05-23,Industrial_Area,0,When does the weekly payout arrive?
+2025-01-11,Nakawa,1,How do I update my payment number?
+2025-01-03,Kawempe,0,How do I update my payment number?
+2025-03-20,Ntinda,1,How do I update my payment number?
+2025-01-02,Makindye,0,"App is showing a wrong fare, please check"
+2025-01-26,CBD_Downtown,0,When does the weekly payout arrive?
+2025-03-29,Rubaga,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-27,Industrial_Area,0,When does the weekly payout arrive?
+2025-01-02,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-03-21,Ntinda,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-04-04,Makindye,1,When does the weekly payout arrive?
+2025-06-12,Makindye,0,When does the weekly payout arrive?
+2025-04-01,Ntinda,1,Bonus helped me stay out today
+2025-06-10,Industrial_Area,0,Bonus helped me stay out today
+2025-02-25,Makindye,1,Why are there no chargers downtown? I lose money when it rains
+2025-02-03,Ntinda,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-02,Nakawa,1,How do I update my payment number?
+2025-02-28,Ntinda,0,When does the weekly payout arrive?
+2025-04-17,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-05-19,CBD_Downtown,0,How do I update my payment number?
+2025-05-15,Industrial_Area,1,"Charging queue at Industrial too long, I lost two hours"
+2025-05-07,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-01-24,CBD_Downtown,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-05-19,CBD_Downtown,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-02-06,Rubaga,0,When does the weekly payout arrive?
+2025-06-03,Industrial_Area,0,How do I update my payment number?
+2025-04-02,Ntinda,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-12,Rubaga,0,When does the weekly payout arrive?
+2025-01-13,Kawempe,0,When does the weekly payout arrive?
+2025-03-07,CBD_Downtown,0,How do I update my payment number?
+2025-01-24,Makindye,0,"Charging queue at Makindye too long, I lost two hours"
+2025-02-21,Nakawa,0,How do I update my payment number?
+2025-06-24,CBD_Downtown,1,Why are there no chargers downtown? I lose money when it rains
+2025-03-22,Kawempe,0,How do I update my payment number?
+2025-04-23,CBD_Downtown,1,"Charger at CBD was free, thank you"
+2025-05-20,Rubaga,0,When does the weekly payout arrive?
+2025-03-03,Kololo_Bugolobi,1,Why are there no chargers downtown? I lose money when it rains
+2025-04-01,Nakawa,1,When does the weekly payout arrive?
+2025-02-24,Industrial_Area,0,"Charger at Industrial was free, thank you"
+2025-03-25,Ntinda,0,When does the weekly payout arrive?
+2025-01-14,Rubaga,1,When does the weekly payout arrive?
+2025-04-03,Rubaga,0,When does the weekly payout arrive?
+2025-04-18,Kawempe,0,Why are there no chargers downtown? I lose money when it rains
+2025-06-18,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-04-05,Nakawa,1,"App is showing a wrong fare, please check"
+2025-02-02,Industrial_Area,1,When does the weekly payout arrive?
+2025-02-05,Kawempe,0,"App is showing a wrong fare, please check"
+2025-01-05,CBD_Downtown,0,How do I update my payment number?
+2025-02-13,Ntinda,0,When does the weekly payout arrive?
+2025-04-13,Ntinda,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-05-14,Kawempe,1,Bonus helped me stay out today
+2025-04-28,Kololo_Bugolobi,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-03-11,CBD_Downtown,0,How do I update my payment number?
+2025-01-12,Kawempe,0,"App is showing a wrong fare, please check"
+2025-03-19,Kawempe,1,Bonus helped me stay out today
+2025-02-02,Kawempe,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-25,Makindye,1,Why are there no chargers downtown? I lose money when it rains
+2025-05-17,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-01-20,Kawempe,0,"App is showing a wrong fare, please check"
+2025-06-09,Kawempe,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-02-16,Nakawa,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-02-13,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-05-23,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-05-10,Nakawa,0,How do I update my payment number?
+2025-04-21,Rubaga,1,When does the weekly payout arrive?
+2025-01-23,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-03-26,Ntinda,0,"App is showing a wrong fare, please check"
+2025-04-01,Nakawa,1,How do I update my payment number?
+2025-04-11,Nakawa,0,How do I update my payment number?
+2025-01-02,Kawempe,0,How do I update my payment number?
+2025-03-10,Kololo_Bugolobi,1,"Charging queue at Kololo too long, I lost two hours"
+2025-03-26,Industrial_Area,0,Bonus helped me stay out today
+2025-01-23,Rubaga,0,When does the weekly payout arrive?
+2025-03-27,Rubaga,0,"Charging queue at Rubaga too long, I lost two hours"
+2025-06-14,Makindye,0,How do I update my payment number?
+2025-05-25,Kololo_Bugolobi,1,"App is showing a wrong fare, please check"
+2025-05-05,Rubaga,0,Bonus helped me stay out today
+2025-04-14,Makindye,0,How do I update my payment number?
+2025-04-30,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-04-13,Kololo_Bugolobi,1,When does the weekly payout arrive?
+2025-01-19,Industrial_Area,0,When does the weekly payout arrive?
+2025-03-02,Industrial_Area,0,Bonus helped me stay out today
+2025-01-23,CBD_Downtown,0,Bonus helped me stay out today
+2025-06-19,Ntinda,0,Bonus helped me stay out today
+2025-04-20,Nakawa,0,Bonus helped me stay out today
+2025-01-05,CBD_Downtown,0,Bonus helped me stay out today
+2025-05-08,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-03-23,Kololo_Bugolobi,1,Bonus helped me stay out today
+2025-04-15,Ntinda,1,When does the weekly payout arrive?
+2025-02-12,Rubaga,0,"App is showing a wrong fare, please check"
+2025-05-30,Makindye,1,"App is showing a wrong fare, please check"
+2025-01-13,CBD_Downtown,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-08,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-05-10,Kawempe,0,How do I update my payment number?
+2025-02-19,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-06-18,Makindye,0,"Charging queue at Makindye too long, I lost two hours"
+2025-01-26,Kawempe,0,Bonus helped me stay out today
+2025-05-30,Kawempe,1,How do I update my payment number?
+2025-05-19,Makindye,0,"Charger at Makindye was free, thank you"
+2025-04-03,Makindye,0,"App is showing a wrong fare, please check"
+2025-02-16,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-03-20,Nakawa,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-03-28,Nakawa,0,How do I update my payment number?
+2025-01-21,CBD_Downtown,0,When does the weekly payout arrive?
+2025-05-25,Nakawa,1,How do I update my payment number?
+2025-05-10,CBD_Downtown,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-05-17,Industrial_Area,0,When does the weekly payout arrive?
+2025-02-16,Rubaga,0,How do I update my payment number?
+2025-03-12,CBD_Downtown,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-11,Kawempe,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-06-15,Kawempe,0,How do I update my payment number?
+2025-02-28,Ntinda,0,When does the weekly payout arrive?
+2025-03-21,Makindye,0,"App is showing a wrong fare, please check"
+2025-05-03,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-02-24,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-04-15,Ntinda,1,How do I update my payment number?
+2025-05-02,Nakawa,1,Bonus helped me stay out today
+2025-01-11,Kololo_Bugolobi,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-03-03,Industrial_Area,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-04-11,Nakawa,0,When does the weekly payout arrive?
+2025-01-14,Kawempe,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-17,Makindye,0,Bonus helped me stay out today
+2025-03-15,Kololo_Bugolobi,0,"Charging queue at Kololo too long, I lost two hours"
+2025-06-26,Industrial_Area,0,How do I update my payment number?
+2025-01-12,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-06-26,Kawempe,0,"Charger at Kawempe was free, thank you"
+2025-04-17,Industrial_Area,0,When does the weekly payout arrive?
+2025-04-05,Nakawa,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-01-29,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-03-05,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-04-09,Rubaga,0,"App is showing a wrong fare, please check"
+2025-06-27,CBD_Downtown,0,How do I update my payment number?
+2025-04-10,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-03-01,Makindye,0,Why are there no chargers downtown? I lose money when it rains
+2025-01-02,Nakawa,0,"App is showing a wrong fare, please check"
+2025-04-13,Industrial_Area,1,"Charger at Industrial was free, thank you"
+2025-05-20,CBD_Downtown,0,Why are there no chargers downtown? I lose money when it rains
+2025-05-13,CBD_Downtown,1,"App is showing a wrong fare, please check"
+2025-05-16,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-03-30,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-04-25,Ntinda,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-29,Ntinda,0,"App is showing a wrong fare, please check"
+2025-03-06,Makindye,0,How do I update my payment number?
+2025-02-09,Rubaga,0,"Wipers and heater finished my charge, range anxiety is real"
+2025-06-11,Makindye,0,When does the weekly payout arrive?
+2025-04-27,Kololo_Bugolobi,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-03-08,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-02-20,Kawempe,0,"Wipers and heater finished my charge, range anxiety is real"
+2025-03-16,CBD_Downtown,0,How do I update my payment number?
+2025-06-30,Makindye,0,"App is showing a wrong fare, please check"
+2025-04-05,Kawempe,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-03-08,Kawempe,0,"App is showing a wrong fare, please check"
+2025-05-02,Nakawa,1,"Charger at Nakawa was free, thank you"
+2025-03-01,CBD_Downtown,0,Why are there no chargers downtown? I lose money when it rains
+2025-06-04,Makindye,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-03-02,Makindye,0,"App is showing a wrong fare, please check"
+2025-05-22,Kololo_Bugolobi,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-04-07,Ntinda,1,"App is showing a wrong fare, please check"
+2025-05-22,CBD_Downtown,1,"App is showing a wrong fare, please check"
+2025-01-05,CBD_Downtown,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-03-13,Ntinda,0,When does the weekly payout arrive?
+2025-03-19,Kololo_Bugolobi,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-06-26,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-05-08,Kawempe,0,How do I update my payment number?
+2025-06-01,Makindye,0,When does the weekly payout arrive?
+2025-01-03,Kololo_Bugolobi,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-05-04,Kawempe,0,When does the weekly payout arrive?
+2025-04-20,Kawempe,0,Bonus helped me stay out today
+2025-04-27,Rubaga,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-05-22,Rubaga,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-01-27,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-03-10,Industrial_Area,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-05,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-06-13,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-03-18,Makindye,0,When does the weekly payout arrive?
+2025-04-29,Rubaga,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-10,Nakawa,1,When does the weekly payout arrive?
+2025-01-28,Rubaga,0,Bonus helped me stay out today
+2025-01-17,Nakawa,0,"App is showing a wrong fare, please check"
+2025-01-11,Ntinda,1,"App is showing a wrong fare, please check"
+2025-05-13,Industrial_Area,1,"Charging queue at Industrial too long, I lost two hours"
+2025-05-24,Nakawa,0,How do I update my payment number?
+2025-01-30,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-02-11,Nakawa,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-05-12,Ntinda,0,How do I update my payment number?
+2025-06-13,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-03-05,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-01-26,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-03-19,Makindye,1,How do I update my payment number?
+2025-01-14,Ntinda,1,"Charger at Ntinda was free, thank you"
+2025-03-04,Kawempe,1,"App is showing a wrong fare, please check"
+2025-01-04,Nakawa,0,Bonus helped me stay out today
+2025-06-30,Rubaga,0,Bonus helped me stay out today
+2025-04-05,Kololo_Bugolobi,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-06-29,Rubaga,0,When does the weekly payout arrive?
+2025-06-15,Kawempe,0,When does the weekly payout arrive?
+2025-04-03,Ntinda,0,How do I update my payment number?
+2025-03-29,Industrial_Area,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-12,Kololo_Bugolobi,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-02-03,Rubaga,0,How do I update my payment number?
+2025-05-31,Makindye,0,How do I update my payment number?
+2025-04-12,Kawempe,1,When does the weekly payout arrive?
+2025-02-07,Makindye,0,"App is showing a wrong fare, please check"
+2025-05-22,Makindye,1,"App is showing a wrong fare, please check"
+2025-03-30,Kawempe,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-05-06,CBD_Downtown,0,How do I update my payment number?
+2025-05-20,Makindye,0,How do I update my payment number?
+2025-05-17,CBD_Downtown,0,When does the weekly payout arrive?
+2025-01-30,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-01-18,Makindye,0,When does the weekly payout arrive?
+2025-02-08,Industrial_Area,0,When does the weekly payout arrive?
+2025-02-22,Kawempe,0,Bonus helped me stay out today
+2025-03-05,Industrial_Area,0,Bonus helped me stay out today
+2025-04-13,Rubaga,1,Bonus helped me stay out today
+2025-01-13,Kololo_Bugolobi,0,How do I update my payment number?
+2025-02-18,Ntinda,0,"App is showing a wrong fare, please check"
+2025-04-29,Makindye,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-06-24,Ntinda,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-02-12,Makindye,0,Why are there no chargers downtown? I lose money when it rains
+2025-01-18,Makindye,0,When does the weekly payout arrive?
+2025-04-02,CBD_Downtown,1,Bonus helped me stay out today
+2025-03-21,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-06-17,Industrial_Area,0,How do I update my payment number?
+2025-05-11,Makindye,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-04-28,Makindye,0,How do I update my payment number?
+2025-02-26,Nakawa,0,"App is showing a wrong fare, please check"
+2025-05-01,Industrial_Area,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-05-22,Kololo_Bugolobi,1,"App is showing a wrong fare, please check"
+2025-02-02,Kawempe,1,How do I update my payment number?
+2025-06-29,Kololo_Bugolobi,0,How do I update my payment number?
+2025-02-27,Rubaga,0,"App is showing a wrong fare, please check"
+2025-03-12,Kololo_Bugolobi,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-06-24,Ntinda,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-06-10,Rubaga,0,How do I update my payment number?
+2025-03-06,Ntinda,0,"App is showing a wrong fare, please check"
+2025-04-09,Nakawa,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-01-19,Rubaga,0,How do I update my payment number?
+2025-04-12,Ntinda,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-05,Rubaga,0,"App is showing a wrong fare, please check"
+2025-06-20,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-06-05,CBD_Downtown,0,When does the weekly payout arrive?
+2025-02-03,Ntinda,0,"App is showing a wrong fare, please check"
+2025-04-06,Kawempe,0,"App is showing a wrong fare, please check"
+2025-05-11,Nakawa,0,Bonus helped me stay out today
+2025-06-16,CBD_Downtown,0,How do I update my payment number?
+2025-05-15,Ntinda,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-02-11,Makindye,1,"Charging queue at Makindye too long, I lost two hours"
+2025-03-31,Kololo_Bugolobi,1,"Charger at Kololo was free, thank you"
+2025-06-05,Makindye,0,"App is showing a wrong fare, please check"
+2025-02-20,Industrial_Area,0,Bonus helped me stay out today
+2025-04-17,Ntinda,0,When does the weekly payout arrive?
+2025-05-18,Makindye,0,"App is showing a wrong fare, please check"
+2025-04-25,Kololo_Bugolobi,0,How do I update my payment number?
+2025-05-26,Industrial_Area,0,How do I update my payment number?
+2025-03-13,Makindye,0,How do I update my payment number?
+2025-05-26,Industrial_Area,0,Bonus helped me stay out today
+2025-02-15,Ntinda,0,When does the weekly payout arrive?
+2025-04-17,Kawempe,0,"App is showing a wrong fare, please check"
+2025-05-14,Nakawa,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-04,Ntinda,1,How do I update my payment number?
+2025-02-28,Nakawa,0,Bonus helped me stay out today
+2025-06-26,Rubaga,0,Bonus helped me stay out today
+2025-03-28,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-06-10,Rubaga,0,How do I update my payment number?
+2025-01-08,Rubaga,0,When does the weekly payout arrive?
+2025-05-18,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-03-26,Rubaga,0,How do I update my payment number?
+2025-01-05,Kololo_Bugolobi,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-08,Kololo_Bugolobi,0,How do I update my payment number?
+2025-04-06,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-03-28,Rubaga,0,When does the weekly payout arrive?
+2025-03-30,Nakawa,0,"App is showing a wrong fare, please check"
+2025-06-01,Kawempe,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-01-22,Ntinda,0,"App is showing a wrong fare, please check"
+2025-02-01,Makindye,0,How do I update my payment number?
+2025-03-16,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-01-12,Makindye,0,Why are there no chargers downtown? I lose money when it rains
+2025-01-23,Rubaga,0,When does the weekly payout arrive?
+2025-05-28,Kawempe,0,"Charger at Kawempe was free, thank you"
+2025-04-07,Kololo_Bugolobi,1,How do I update my payment number?
+2025-05-20,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-06-25,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-02-22,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-06-06,Kawempe,0,"App is showing a wrong fare, please check"
+2025-04-09,Ntinda,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-04-05,Nakawa,1,Bonus helped me stay out today
+2025-05-23,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-01-30,CBD_Downtown,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-06-09,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-02-07,Makindye,0,"App is showing a wrong fare, please check"
+2025-06-28,Kawempe,0,When does the weekly payout arrive?
+2025-01-04,Nakawa,0,"App is showing a wrong fare, please check"
+2025-01-16,Rubaga,0,How do I update my payment number?
+2025-01-21,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-01-02,Nakawa,0,"App is showing a wrong fare, please check"
+2025-03-01,Industrial_Area,0,Bonus helped me stay out today
+2025-06-01,Nakawa,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-05-18,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-05-18,Ntinda,0,When does the weekly payout arrive?
+2025-02-04,Ntinda,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-02-08,Nakawa,0,"Charger at Nakawa was free, thank you"
+2025-02-09,Kololo_Bugolobi,0,How do I update my payment number?
+2025-01-14,CBD_Downtown,1,When does the weekly payout arrive?
+2025-02-12,Nakawa,0,When does the weekly payout arrive?
+2025-03-09,CBD_Downtown,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-05-11,Nakawa,0,"App is showing a wrong fare, please check"
+2025-02-24,Rubaga,0,"App is showing a wrong fare, please check"
+2025-05-23,Nakawa,0,When does the weekly payout arrive?
+2025-02-17,Ntinda,0,"App is showing a wrong fare, please check"
+2025-01-24,Makindye,0,"Charger at Makindye was free, thank you"
+2025-01-09,Rubaga,0,Bonus helped me stay out today
+2025-04-26,Kawempe,0,Bonus helped me stay out today
+2025-05-18,Kawempe,0,When does the weekly payout arrive?
+2025-05-19,Rubaga,0,Why are there no chargers downtown? I lose money when it rains
+2025-05-17,Kawempe,0,"App is showing a wrong fare, please check"
+2025-02-26,Nakawa,0,How do I update my payment number?
+2025-02-12,Ntinda,0,"App is showing a wrong fare, please check"
+2025-06-05,Ntinda,0,"Charger at Ntinda was free, thank you"
+2025-04-09,Kawempe,0,When does the weekly payout arrive?
+2025-06-04,Rubaga,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-17,Makindye,0,"Charger at Makindye was free, thank you"
+2025-02-03,Kawempe,0,"App is showing a wrong fare, please check"
+2025-02-07,Kawempe,0,When does the weekly payout arrive?
+2025-06-15,Makindye,0,When does the weekly payout arrive?
+2025-04-20,Makindye,0,"Charger at Makindye was free, thank you"
+2025-06-07,Industrial_Area,0,When does the weekly payout arrive?
+2025-03-22,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-02-05,Kololo_Bugolobi,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-06,Kololo_Bugolobi,0,How do I update my payment number?
+2025-01-04,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-03-12,Industrial_Area,1,"Charging queue at Industrial too long, I lost two hours"
+2025-05-21,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-05-29,CBD_Downtown,0,How do I update my payment number?
+2025-03-24,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-03-18,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-06-02,CBD_Downtown,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-06-23,Nakawa,0,Bonus helped me stay out today
+2025-01-13,Industrial_Area,0,"Wipers and heater finished my charge, range anxiety is real"
+2025-01-30,Ntinda,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-24,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-06-25,Ntinda,0,When does the weekly payout arrive?
+2025-06-25,Rubaga,0,How do I update my payment number?
+2025-01-08,Nakawa,0,Bonus helped me stay out today
+2025-04-26,Kololo_Bugolobi,0,How do I update my payment number?
+2025-05-16,Nakawa,0,How do I update my payment number?
+2025-02-07,Nakawa,0,How do I update my payment number?
+2025-03-09,CBD_Downtown,1,Bonus helped me stay out today
+2025-01-13,Kololo_Bugolobi,0,How do I update my payment number?
+2025-02-10,Makindye,0,How do I update my payment number?
+2025-02-25,Industrial_Area,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-01-13,Makindye,0,"Charger at Makindye was free, thank you"
+2025-04-27,Ntinda,1,"App is showing a wrong fare, please check"
+2025-05-17,CBD_Downtown,0,When does the weekly payout arrive?
+2025-01-30,Makindye,0,When does the weekly payout arrive?
+2025-06-07,Kololo_Bugolobi,0,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-02-14,Ntinda,1,Why are there no chargers downtown? I lose money when it rains
+2025-03-10,Kololo_Bugolobi,1,Bonus helped me stay out today
+2025-01-13,CBD_Downtown,0,Bonus helped me stay out today
+2025-06-07,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-05-26,Rubaga,0,"App is showing a wrong fare, please check"
+2025-06-07,Rubaga,0,How do I update my payment number?
+2025-03-30,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-01-25,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-02-09,Industrial_Area,0,"Charger at Industrial was free, thank you"
+2025-04-29,Ntinda,1,How do I update my payment number?
+2025-01-16,CBD_Downtown,0,How do I update my payment number?
+2025-05-11,Kawempe,0,How do I update my payment number?
+2025-04-01,Industrial_Area,1,"App is showing a wrong fare, please check"
+2025-01-02,Kawempe,0,How do I update my payment number?
+2025-06-08,Nakawa,0,When does the weekly payout arrive?
+2025-04-23,Ntinda,1,Why are there no chargers downtown? I lose money when it rains
+2025-05-16,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-05-01,Makindye,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-05-29,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-01-17,Ntinda,0,Bonus helped me stay out today
+2025-02-17,Makindye,0,Bonus helped me stay out today
+2025-04-14,Kololo_Bugolobi,0,"Charging queue at Kololo too long, I lost two hours"
+2025-05-11,Industrial_Area,0,When does the weekly payout arrive?
+2025-04-22,Kawempe,1,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-17,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-05-11,CBD_Downtown,0,How do I update my payment number?
+2025-02-08,Rubaga,0,"App is showing a wrong fare, please check"
+2025-05-12,Nakawa,0,How do I update my payment number?
+2025-01-19,CBD_Downtown,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-03-07,CBD_Downtown,0,When does the weekly payout arrive?
+2025-05-24,Industrial_Area,0,Bonus helped me stay out today
+2025-03-26,Makindye,0,When does the weekly payout arrive?
+2025-06-22,Makindye,0,How do I update my payment number?
+2025-01-01,Kawempe,0,When does the weekly payout arrive?
+2025-02-26,Kololo_Bugolobi,0,How do I update my payment number?
+2025-06-07,Nakawa,0,When does the weekly payout arrive?
+2025-04-17,Ntinda,0,"App is showing a wrong fare, please check"
+2025-01-16,Kololo_Bugolobi,0,How do I update my payment number?
+2025-01-10,Ntinda,1,"App is showing a wrong fare, please check"
+2025-02-22,Ntinda,0,"Charging queue at Ntinda too long, I lost two hours"
+2025-04-07,Industrial_Area,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-05-29,CBD_Downtown,0,Bonus helped me stay out today
+2025-01-19,CBD_Downtown,0,Why are there no chargers downtown? I lose money when it rains
+2025-01-16,Nakawa,0,Bonus helped me stay out today
+2025-03-08,Rubaga,0,Bonus helped me stay out today
+2025-06-04,Industrial_Area,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-02,Makindye,0,"App is showing a wrong fare, please check"
+2025-02-08,Industrial_Area,0,How do I update my payment number?
+2025-01-14,Kololo_Bugolobi,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-06-10,Industrial_Area,0,Why are there no chargers downtown? I lose money when it rains
+2025-02-23,Nakawa,0,When does the weekly payout arrive?
+2025-03-08,CBD_Downtown,0,"Charger at CBD was free, thank you"
+2025-03-02,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-05-23,Makindye,0,Why are there no chargers downtown? I lose money when it rains
+2025-04-19,Nakawa,1,How do I update my payment number?
+2025-01-10,Kololo_Bugolobi,1,Bonus helped me stay out today
+2025-01-09,Nakawa,0,Bonus helped me stay out today
+2025-06-08,Nakawa,0,How do I update my payment number?
+2025-01-25,Kawempe,0,"Charger at Kawempe was free, thank you"
+2025-05-02,Ntinda,1,Why are there no chargers downtown? I lose money when it rains
+2025-05-21,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-04-10,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-03-28,Ntinda,0,"Charging queue at Ntinda too long, I lost two hours"
+2025-05-15,Nakawa,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-11,CBD_Downtown,1,When does the weekly payout arrive?
+2025-04-23,Kawempe,1,"App is showing a wrong fare, please check"
+2025-06-24,Rubaga,1,Why are there no chargers downtown? I lose money when it rains
+2025-03-27,Ntinda,0,"App is showing a wrong fare, please check"
+2025-05-10,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-01-28,Nakawa,0,"App is showing a wrong fare, please check"
+2025-04-18,Industrial_Area,0,"Charger at Industrial was free, thank you"
+2025-05-13,Rubaga,1,"Charging queue at Rubaga too long, I lost two hours"
+2025-01-23,Kawempe,0,"No fast charger near CBD, I had to ride far with 8 percent battery"
+2025-03-09,Kololo_Bugolobi,1,"Charging queue at Kololo too long, I lost two hours"
+2025-06-29,Kololo_Bugolobi,0,Why are there no chargers downtown? I lose money when it rains
+2025-02-12,CBD_Downtown,0,"App is showing a wrong fare, please check"
+2025-05-24,Kololo_Bugolobi,0,"Charger at Kololo was free, thank you"
+2025-05-26,Rubaga,0,"Charger at Rubaga was free, thank you"
+2025-05-14,Kololo_Bugolobi,1,"App is showing a wrong fare, please check"
+2025-06-19,Industrial_Area,0,When does the weekly payout arrive?
+2025-03-05,Rubaga,0,How do I update my payment number?
+2025-01-10,Ntinda,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-05-28,Kawempe,0,Bonus helped me stay out today
+2025-02-23,CBD_Downtown,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-06-19,Kololo_Bugolobi,0,"App is showing a wrong fare, please check"
+2025-01-26,Nakawa,0,"App is showing a wrong fare, please check"
+2025-03-22,Kololo_Bugolobi,0,"Bike died on Jinja Road in the rain, had to push it"
+2025-04-29,Kawempe,1,When does the weekly payout arrive?
+2025-06-25,Industrial_Area,0,"App is showing a wrong fare, please check"
+2025-03-17,Nakawa,0,How do I update my payment number?
+2025-02-03,Industrial_Area,0,Bonus helped me stay out today
+2025-06-25,CBD_Downtown,0,How do I update my payment number?
+2025-06-07,Ntinda,0,"App is showing a wrong fare, please check"
+2025-06-30,Industrial_Area,0,How do I update my payment number?
+2025-04-13,Industrial_Area,1,"Charging queue at Industrial too long, I lost two hours"
+2025-01-24,Kololo_Bugolobi,0,How do I update my payment number?
+2025-01-14,Kololo_Bugolobi,1,"Stuck in traffic in the rain and battery near zero, nobody to help"
+2025-03-04,Kawempe,1,"Bike died on Jinja Road in the rain, had to push it"
+2025-03-24,Rubaga,0,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-01-14,CBD_Downtown,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-04-25,Nakawa,0,Bonus helped me stay out today
+2025-04-13,Makindye,1,"App is showing a wrong fare, please check"
+2025-06-10,Kololo_Bugolobi,0,When does the weekly payout arrive?
+2025-05-25,CBD_Downtown,1,"Wipers and heater finished my charge, range anxiety is real"
+2025-01-15,Nakawa,1,"App is showing a wrong fare, please check"
+2025-03-11,CBD_Downtown,0,How do I update my payment number?
+2025-04-04,Kololo_Bugolobi,1,"Battery dropped fast in the rain, I am worried I will get stuck"
+2025-03-25,Makindye,0,When does the weekly payout arrive?
+2025-03-21,Kololo_Bugolobi,0,Bonus helped me stay out today
+2025-03-03,Rubaga,1,How do I update my payment number?
